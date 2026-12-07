@@ -1,0 +1,92 @@
+
+<style>
+    #books-chart {
+        font-family: Arial, sans-serif;
+        background: #f5f5f5;
+    }
+
+    #books-chart text {
+        font-size: 14px;
+        fill: black;
+    }
+
+    #books-chart #chart-title {
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    #books-chart line {
+        stroke: black;
+        stroke-width: 2;
+    }
+</style>
+
+<svg id="books-chart" width="600" height="350">
+
+    <text id="chart-title"
+          x="300" y="30"
+          text-anchor="middle">
+        Number of Books by Star Rating
+    </text>
+
+    <!-- Y axis -->
+    <line x1="70" y1="60"
+          x2="70" y2="270"></line>
+
+    <!-- X axis -->
+    <line x1="70" y1="270"
+          x2="550" y2="270"></line>
+
+    
+    <rect x="70" y="60.0"
+          width="55" height="210.0"
+          fill="steelblue"></rect>
+
+    <text x="97.5" y="52.0"
+          text-anchor="middle">15</text>
+
+    <text x="97.5" y="295"
+          text-anchor="middle">1 Star</text>
+    
+    <rect x="165" y="158.0"
+          width="55" height="112.0"
+          fill="steelblue"></rect>
+
+    <text x="192.5" y="150.0"
+          text-anchor="middle">8</text>
+
+    <text x="192.5" y="295"
+          text-anchor="middle">2 Star</text>
+    
+    <rect x="260" y="88.0"
+          width="55" height="182.0"
+          fill="steelblue"></rect>
+
+    <text x="287.5" y="80.0"
+          text-anchor="middle">13</text>
+
+    <text x="287.5" y="295"
+          text-anchor="middle">3 Star</text>
+    
+    <rect x="355" y="130.0"
+          width="55" height="140.0"
+          fill="steelblue"></rect>
+
+    <text x="382.5" y="122.0"
+          text-anchor="middle">10</text>
+
+    <text x="382.5" y="295"
+          text-anchor="middle">4 Star</text>
+    
+    <rect x="450" y="74.0"
+          width="55" height="196.0"
+          fill="steelblue"></rect>
+
+    <text x="477.5" y="66.0"
+          text-anchor="middle">14</text>
+
+    <text x="477.5" y="295"
+          text-anchor="middle">5 Star</text>
+    
+
+</svg>
