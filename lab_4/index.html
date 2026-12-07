@@ -1,0 +1,661 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>BSDS Results Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="chart-holder" class="dev">
+
+    <header id="header">
+        <h1>BSDS Results Dashboard</h1>
+        <p>
+            This dashboard presents the performance
+            of students in five subjects.
+        </p>
+    </header>
+
+    <div id="chart-components">
+
+        <main id="main">
+            
+<style>
+
+#student-bars {
+    background: #eeeeee;
+    font-family: Arial;
+}
+
+#student-bars text {
+    font-size: 9px;
+    fill: black;
+}
+
+#student-bars .ok {
+    fill: teal;
+}
+
+#student-bars .low {
+    fill: red;
+}
+
+#student-bars .pass-line {
+    stroke: black;
+    stroke-width: 1.5;
+    stroke-dasharray: 5 4;
+}
+
+</style>
+
+
+<svg id="student-bars"
+    width="520"
+    height="300"
+    viewBox="0 0 520 300">
+
+    <text x="260" y="16"
+        text-anchor="middle"
+        font-size="13">
+
+        Student Average Marks
+
+    </text>
+
+    <g transform="translate(35, 25)">
+
+        <!-- X axis -->
+
+        <line x1="0"
+            y1="205"
+            x2="465"
+            y2="205"
+            stroke="black"/>
+
+        <!-- Passing line at 60 -->
+
+        <line class="pass-line"
+            x1="0"
+            y1="82.0"
+            x2="465"
+            y2="82.0"/>
+
+        <text x="3" y="78.0">
+            60 Pass Mark
+        </text>
+
+        <!-- Student bars -->
+
+        
+    <rect
+        class="ok"
+        x="0"
+        y="0.00"
+        width="13"
+        height="205.00">
+
+        <title>
+            Rabia Aslam - 100.0
+        </title>
+
+    </rect>
+
+    <text
+        transform="translate(6.5,
+        213) rotate(-60)"
+        text-anchor="end">
+
+        Rabia
+
+    </text>
+    
+    <rect
+        class="ok"
+        x="18"
+        y="21.32"
+        width="13"
+        height="183.68">
+
+        <title>
+            Laiba Khan - 89.6
+        </title>
+
+    </rect>
+
+    <text
+        transform="translate(24.5,
+        213) rotate(-60)"
+        text-anchor="end">
+
+        Laiba
+
+    </text>
+    
+    <rect
+        class="ok"
+        x="36"
+        y="29.93"
+        width="13"
+        height="175.07">
+
+        <title>
+            Fatima Noor - 85.4
+        </title>
+
+    </rect>
+
+    <text
+        transform="translate(42.5,
+        213) rotate(-60)"
+        text-anchor="end">
+
+        Fatima
+
+    </text>
+    
+    <rect
+        class="ok"
+        x="54"
+        y="39.36"
+        width="13"
+        height="165.64">
+
+        <title>
+            Saad Anwar - 80.8
+        </title>
+
+    </rect>
+
+    <text
+        transform="translate(60.5,
+        213) rotate(-60)"
+        text-anchor="end">
+
+        Saad
+
+    </text>
+    
+    <rect
+        class="ok"
+        x="72"
+        y="43.46"
+        width="13"
+        height="161.54">
+
+        <title>
+            Hassan Butt - 78.8
+        </title>
+
+    </rect>
+
+    <text
+        transform="translate(78.5,
+        213) rotate(-60)"
+        text-anchor="end">
+
+        Hassan
+
+    </text>
+    
+    <rect
+        class="ok"
+        x="90"
+        y="45.92"
+        width="13"
+        height="159.08">
+
+        <title>
+            Noor Fatima - 77.6
+        </title>
+
+    </rect>
+
+    <text
+        transform="translate(96.5,
+        213) rotate(-60)"
+        text-anchor="end">
+
+        Noor
+
+    </text>
+    
+    <rect
+        class="ok"
+        x="108"
+        y="46.33"
+        width="13"
+        height="158.67">
+
+        <title>
+            Danish Iqbal - 77.4
+        </title>
+
+    </rect>
+
+    <text
+        transform="translate(114.5,
+        213) rotate(-60)"
+        text-anchor="end">
+
+        Danish
+
+    </text>
+    
+    <rect
+        class="ok"
+        x="126"
+        y="47.97"
+        width="13"
+        height="157.03">
+
+        <title>
+            Omar Farooq - 76.6
+        </title>
+
+    </rect>
+
+    <text
+        transform="translate(132.5,
+        213) rotate(-60)"
+        text-anchor="end">
+
+        Omar
+
+    </text>
+    
+    <rect
+        class="ok"
+        x="144"
+        y="53.30"
+        width="13"
+        height="151.70">
+
+        <title>
+            Ali Khan - 74.0
+        </title>
+
+    </rect>
+
+    <text
+        transform="translate(150.5,
+        213) rotate(-60)"
+        text-anchor="end">
+
+        Ali
+
+    </text>
+    
+    <rect
+        class="ok"
+        x="162"
+        y="59.86"
+        width="13"
+        height="145.14">
+
+        <title>
+            Sana Rauf - 70.8
+        </title>
+
+    </rect>
+
+    <text
+        transform="translate(168.5,
+        213) rotate(-60)"
+        text-anchor="end">
+
+        Sana
+
+    </text>
+    
+    <rect
+        class="ok"
+        x="180"
+        y="60.27"
+        width="13"
+        height="144.73">
+
+        <title>
+            Sara Ahmed - 70.6
+        </title>
+
+    </rect>
+
+    <text
+        transform="translate(186.5,
+        213) rotate(-60)"
+        text-anchor="end">
+
+        Sara
+
+    </text>
+    
+    <rect
+        class="ok"
+        x="198"
+        y="61.09"
+        width="13"
+        height="143.91">
+
+        <title>
+            Talha Mehmood - 70.2
+        </title>
+
+    </rect>
+
+    <text
+        transform="translate(204.5,
+        213) rotate(-60)"
+        text-anchor="end">
+
+        Talha
+
+    </text>
+    
+    <rect
+        class="ok"
+        x="216"
+        y="61.50"
+        width="13"
+        height="143.50">
+
+        <title>
+            Ayesha Siddiqui - 70.0
+        </title>
+
+    </rect>
+
+    <text
+        transform="translate(222.5,
+        213) rotate(-60)"
+        text-anchor="end">
+
+        Ayesha
+
+    </text>
+    
+    <rect
+        class="ok"
+        x="234"
+        y="63.55"
+        width="13"
+        height="141.45">
+
+        <title>
+            Usman Tariq - 69.0
+        </title>
+
+    </rect>
+
+    <text
+        transform="translate(240.5,
+        213) rotate(-60)"
+        text-anchor="end">
+
+        Usman
+
+    </text>
+    
+    <rect
+        class="ok"
+        x="252"
+        y="67.24"
+        width="13"
+        height="137.76">
+
+        <title>
+            Maryam Shah - 67.2
+        </title>
+
+    </rect>
+
+    <text
+        transform="translate(258.5,
+        213) rotate(-60)"
+        text-anchor="end">
+
+        Maryam
+
+    </text>
+    
+    <rect
+        class="ok"
+        x="270"
+        y="68.47"
+        width="13"
+        height="136.53">
+
+        <title>
+            Imran Haider - 66.6
+        </title>
+
+    </rect>
+
+    <text
+        transform="translate(276.5,
+        213) rotate(-60)"
+        text-anchor="end">
+
+        Imran
+
+    </text>
+    
+    <rect
+        class="ok"
+        x="288"
+        y="69.29"
+        width="13"
+        height="135.71">
+
+        <title>
+            Kamran Yousaf - 66.2
+        </title>
+
+    </rect>
+
+    <text
+        transform="translate(294.5,
+        213) rotate(-60)"
+        text-anchor="end">
+
+        Kamran
+
+    </text>
+    
+    <rect
+        class="ok"
+        x="306"
+        y="72.16"
+        width="13"
+        height="132.84">
+
+        <title>
+            Iqra Javed - 64.8
+        </title>
+
+    </rect>
+
+    <text
+        transform="translate(312.5,
+        213) rotate(-60)"
+        text-anchor="end">
+
+        Iqra
+
+    </text>
+    
+    <rect
+        class="ok"
+        x="324"
+        y="73.39"
+        width="13"
+        height="131.61">
+
+        <title>
+            Zainab Ali - 64.2
+        </title>
+
+    </rect>
+
+    <text
+        transform="translate(330.5,
+        213) rotate(-60)"
+        text-anchor="end">
+
+        Zainab
+
+    </text>
+    
+    <rect
+        class="ok"
+        x="342"
+        y="79.95"
+        width="13"
+        height="125.05">
+
+        <title>
+            Bilal Hussain - 61.0
+        </title>
+
+    </rect>
+
+    <text
+        transform="translate(348.5,
+        213) rotate(-60)"
+        text-anchor="end">
+
+        Bilal
+
+    </text>
+    
+    <rect
+        class="low"
+        x="360"
+        y="84.46"
+        width="13"
+        height="120.54">
+
+        <title>
+            Mahnoor Zafar - 58.8
+        </title>
+
+    </rect>
+
+    <text
+        transform="translate(366.5,
+        213) rotate(-60)"
+        text-anchor="end">
+
+        Mahnoor
+
+    </text>
+    
+    <rect
+        class="low"
+        x="378"
+        y="88.15"
+        width="13"
+        height="116.85">
+
+        <title>
+            Hina Malik - 57.0
+        </title>
+
+    </rect>
+
+    <text
+        transform="translate(384.5,
+        213) rotate(-60)"
+        text-anchor="end">
+
+        Hina
+
+    </text>
+    
+    <rect
+        class="low"
+        x="396"
+        y="89.38"
+        width="13"
+        height="115.62">
+
+        <title>
+            Hamza Raza - 56.4
+        </title>
+
+    </rect>
+
+    <text
+        transform="translate(402.5,
+        213) rotate(-60)"
+        text-anchor="end">
+
+        Hamza
+
+    </text>
+    
+    <rect
+        class="low"
+        x="414"
+        y="89.79"
+        width="13"
+        height="115.21">
+
+        <title>
+            Faisal Qureshi - 56.2
+        </title>
+
+    </rect>
+
+    <text
+        transform="translate(420.5,
+        213) rotate(-60)"
+        text-anchor="end">
+
+        Faisal
+
+    </text>
+    
+    <rect
+        class="low"
+        x="432"
+        y="108.65"
+        width="13"
+        height="96.35">
+
+        <title>
+            Asad Mirza - 47.0
+        </title>
+
+    </rect>
+
+    <text
+        transform="translate(438.5,
+        213) rotate(-60)"
+        text-anchor="end">
+
+        Asad
+
+    </text>
+    
+
+    </g>
+
+</svg>
+
+        </main>
+
+        <aside id="sidebar">
+            Useful information about the chart.
+        </aside>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

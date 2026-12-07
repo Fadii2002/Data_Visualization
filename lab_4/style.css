@@ -1,0 +1,65 @@
+
+body {
+    background: #eeeeee;
+    font-family: Arial;
+}
+
+.dev {
+    border: 1px solid red;
+}
+
+.dev div, .dev main, .dev aside {
+    border: 1px dashed green;
+}
+
+#chart-holder {
+    width: 720px;
+    background: white;
+    margin: 20px auto;
+}
+
+#header {
+    padding: 12px 18px;
+}
+
+#chart-components {
+    height: 320px;
+    position: relative;
+}
+
+#main, #sidebar {
+    position: absolute;
+    top: 0;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+#main {
+    left: 0;
+    width: 75%;
+    background: #f2f2f2;
+}
+
+#sidebar {
+    right: 0;
+    width: 25%;
+    padding: 10px;
+}
+
+#student-bars {
+    max-width: 100%;
+    height: auto;
+}
+
+#student-bars .low {
+    fill: red;
+}
+
+#student-bars .ok {
+    fill: teal;
+}
+
+#student-bars .pass-line {
+    stroke: black;
+    stroke-dasharray: 5 4;
+}

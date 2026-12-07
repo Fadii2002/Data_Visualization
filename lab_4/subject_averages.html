@@ -1,0 +1,152 @@
+
+<style>
+
+#chart {
+    background: #eeeeee;
+    font-family: Arial;
+}
+
+#chart text {
+    font-size: 10px;
+    fill: black;
+}
+
+#chart .title {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#chart .average-line {
+    stroke: teal;
+    stroke-width: 2.5;
+    fill: none;
+}
+
+#chart circle {
+    fill: teal;
+}
+
+#chart line {
+    stroke: #444;
+    stroke-width: 1.5;
+}
+
+#chart rect {
+    fill: white;
+    stroke: teal;
+}
+
+</style>
+
+<svg id="chart" width="380" height="210">
+
+    <text class="title"
+        x="190" y="18"
+        text-anchor="middle">
+        Class Average by Subject
+    </text>
+
+    <!-- X axis -->
+    <line x1="35" y1="180"
+          x2="365" y2="180"/>
+
+    <!-- Y axis -->
+    <line x1="35" y1="30"
+          x2="35" y2="180"/>
+
+    <!-- Y axis label -->
+    <text x="13" y="110"
+        transform="rotate(-90 13 110)"
+        text-anchor="middle">
+        Average Marks
+    </text>
+
+    <!-- Legend -->
+    <rect x="265" y="28"
+        width="100" height="22"/>
+
+    <line x1="272" y1="39"
+        x2="292" y2="39"
+        stroke="teal"
+        stroke-width="2"/>
+
+    <text x="297" y="43">
+        Average
+    </text>
+
+    <!-- Line connecting averages -->
+    <path class="average-line"
+        d="M 55 74.58 L 123 74.72 L 191 63.10 L 259 70.24 L 327 88.02"/>
+
+    <!-- Circles -->
+    
+    <circle
+        cx="55"
+        cy="74.58"
+        r="4">
+    </circle>
+    
+    <circle
+        cx="123"
+        cy="74.72"
+        r="4">
+    </circle>
+    
+    <circle
+        cx="191"
+        cy="63.10"
+        r="4">
+    </circle>
+    
+    <circle
+        cx="259"
+        cy="70.24"
+        r="4">
+    </circle>
+    
+    <circle
+        cx="327"
+        cy="88.02"
+        r="4">
+    </circle>
+    
+
+    <!-- Subject names -->
+    
+    <text
+        x="55"
+        y="198"
+        text-anchor="middle">
+        Math
+    </text>
+    
+    <text
+        x="123"
+        y="198"
+        text-anchor="middle">
+        Stats
+    </text>
+    
+    <text
+        x="191"
+        y="198"
+        text-anchor="middle">
+        Python
+    </text>
+    
+    <text
+        x="259"
+        y="198"
+        text-anchor="middle">
+        Databases
+    </text>
+    
+    <text
+        x="327"
+        y="198"
+        text-anchor="middle">
+        English
+    </text>
+    
+
+</svg>

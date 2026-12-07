@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8">
+
+<title>D3 Scatter Plot</title>
+
+<style>
+
+body {
+    font-family: Arial;
+}
+
+#scatter-chart {
+    background: #eeeeee;
+}
+
+#scatter-chart circle {
+    opacity: 0.6;
+    stroke: black;
+    stroke-width: 0.5;
+}
+
+#scatter-chart circle.A {
+    fill: red;
+}
+
+#scatter-chart circle.B {
+    fill: blue;
+}
+
+#scatter-chart circle.C {
+    fill: green;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>Math vs Python Marks</h2>
+
+<svg id="scatter-chart"
+     width="520"
+     height="390">
+</svg>
+
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+
+<script>
+
+// Student data
+const data = [{"x": 162.0, "y": 110.5, "r": 7.4, "section": "B", "name": "Ali Khan", "average": 74.0}, {"x": 211.5, "y": 106.0, "r": 7.06, "section": "A", "name": "Sara Ahmed", "average": 70.6}, {"x": 130.5, "y": 164.5, "r": 6.1, "section": "B", "name": "Bilal Hussain", "average": 61.0}, {"x": 135.0, "y": 187.0, "r": 5.7, "section": "B", "name": "Hina Malik", "average": 57.0}, {"x": 202.5, "y": 169.0, "r": 7.659999999999999, "section": "A", "name": "Omar Farooq", "average": 76.6}, {"x": 216.0, "y": 173.5, "r": 7.0, "section": "B", "name": "Ayesha Siddiqui", "average": 70.0}, {"x": 189.0, "y": 178.0, "r": 6.9, "section": "C", "name": "Usman Tariq", "average": 69.0}, {"x": 193.5, "y": 79.0, "r": 8.540000000000001, "section": "A", "name": "Fatima Noor", "average": 85.4}, {"x": 121.5, "y": 191.5, "r": 5.64, "section": "B", "name": "Hamza Raza", "average": 56.4}, {"x": 216.0, "y": 196.0, "r": 6.42, "section": "A", "name": "Zainab Ali", "average": 64.2}, {"x": 171.0, "y": 88.0, "r": 7.74, "section": "A", "name": "Danish Iqbal", "average": 77.4}, {"x": 121.5, "y": 110.5, "r": 6.720000000000001, "section": "B", "name": "Maryam Shah", "average": 67.2}, {"x": 180.0, "y": 106.0, "r": 7.0200000000000005, "section": "A", "name": "Talha Mehmood", "average": 70.2}, {"x": 220.5, "y": 115.0, "r": 7.76, "section": "B", "name": "Noor Fatima", "average": 77.6}, {"x": 72.0, "y": 214.0, "r": 4.7, "section": "A", "name": "Asad Mirza", "average": 47.0}, {"x": 144.0, "y": 160.0, "r": 6.4799999999999995, "section": "B", "name": "Iqra Javed", "average": 64.8}, {"x": 225.0, "y": 74.5, "r": 8.08, "section": "A", "name": "Saad Anwar", "average": 80.8}, {"x": 256.5, "y": 83.5, "r": 8.959999999999999, "section": "C", "name": "Laiba Khan", "average": 89.6}, {"x": 216.0, "y": 133.0, "r": 7.88, "section": "A", "name": "Hassan Butt", "average": 78.8}, {"x": 315.0, "y": 25.0, "r": 10.0, "section": "B", "name": "Rabia Aslam", "average": 100.0}, {"x": 153.0, "y": 178.0, "r": 5.62, "section": "C", "name": "Faisal Qureshi", "average": 56.2}, {"x": 153.0, "y": 227.5, "r": 5.88, "section": "B", "name": "Mahnoor Zafar", "average": 58.8}, {"x": 184.5, "y": 299.5, "r": 6.62, "section": "B", "name": "Kamran Yousaf", "average": 66.2}, {"x": 162.0, "y": 164.5, "r": 7.08, "section": "A", "name": "Sana Rauf", "average": 70.8}, {"x": 162.0, "y": 83.5, "r": 6.659999999999999, "section": "B", "name": "Imran Haider", "average": 66.6}];
+
+
+// Chart function
+function chartCircles(data) {
+
+    const chart = d3.select("#scatter-chart");
+
+
+    // X axis
+    chart.append("line")
+        .attr("x1", 35)
+        .attr("y1", 340)
+        .attr("x2", 500)
+        .attr("y2", 340)
+        .attr("stroke", "black");
+
+
+    // Y axis
+    chart.append("line")
+        .attr("x1", 35)
+        .attr("y1", 25)
+        .attr("x2", 35)
+        .attr("y2", 340)
+        .attr("stroke", "black");
+
+
+    // Create circles using D3 data join
+    chart.selectAll("circle")
+        .data(data)
+        .enter()
+        .append("circle")
+
+        .attr("class", d => d.section)
+
+        .attr("cx", d => d.x)
+
+        .attr("cy", d => d.y)
+
+        .attr("r", d => d.r)
+
+        .append("title")
+
+        .text(d =>
+            d.name + " | Section: " +
+            d.section + " | Average: " +
+            d.average
+        );
+
+
+    // X axis label
+    chart.append("text")
+        .attr("x", 270)
+        .attr("y", 380)
+        .attr("text-anchor", "middle")
+        .text("Math");
+
+
+    // Y axis label
+    chart.append("text")
+        .attr("transform", "translate(14,185) rotate(-90)")
+        .attr("text-anchor", "middle")
+        .text("Python");
+
+}
+
+
+// Draw chart
+chartCircles(data);
+
+</script>
+
+</body>
+
+</html>
